@@ -1,8 +1,5 @@
 const removeFromArray = function(arr, ...num) {
-    for(const value of num) {
-       arr = arr.filter(item => (item !== value))
-    }
-    return arr;
+    return arr.filter(item => !num.includes(item));
 };
 
 // Do not edit below this line
